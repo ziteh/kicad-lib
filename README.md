@@ -7,6 +7,9 @@ My [KiCad](https://www.kicad.org/) symbol, footprint and 3D model libraries.
 - `ZiTe_Lib.3dshapes`: 3D models (generated STEP files)
 - `3d`: 3D model sources and build script
 
+> [!NOTE]
+> This repo contains LLM-assisted code; please review and validate it as appropriate.
+
 ## Usage
 
 Add this repo to your project as a [git submodule](https://git-scm.com/docs/git-submodule):
