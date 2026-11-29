@@ -34,6 +34,17 @@ git add ziteh_kicad_lib
 git commit -m "chore: update ziteh kicad lib"
 ```
 
+## Edit Footprints
+
+The Footprint Editor can open this library without a KiCad project.
+
+1. In the KiCad project manager, close any open project (*File* > *Close Project*), then open the *Footprint Editor*.
+2. Once only: in *Preferences* > *Manage Footprint Libraries* > *Global Libraries*, add the `ZiTe_Lib.pretty` folder of the clone you want to edit. Set its nickname to `ZiTe_Lib_dev`.
+3. Click *Library Tree* to show the tree on the left, then double-click a footprint under `ZiTe_Lib_dev`..
+4. Save , not *Export*.
+
+> Use a nickname other than `ZiTe_Lib` for the global entry. A project's own `ZiTe_Lib` entry takes precedence over it, so with a project open you may edit the submodule copy instead.
+
 ## Naming
 
 Follow the style of the [KiCad Library Convention](https://klc.kicad.org/).
