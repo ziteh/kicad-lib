@@ -44,6 +44,23 @@ Follow the style of the [KiCad Library Convention](https://klc.kicad.org/).
 - Separate fields with `_`. Keep the `-` inside part numbers.
 - Write dimensions as `5x7mm` and pitch as `P0.5mm`.
 
+## Part Number Fields
+
+Record part numbers in these fields, using the names exactly as written:
+
+| Field           | Value                     | Example           |
+| :-------------- | :------------------------ | :---------------- |
+| `JLCPCB Part #` | JLCPCB / LCSC part number | `C262657`         |
+| `MFR. Part #`   | Manufacturer part number  | `AFC01-S08FCA-00` |
+
+`JLCPCB Part #` work with [Fabrication Toolkit](https://github.com/bennymeg/Fabrication-Toolkit), a KiCad plugin that generates JLCPCB production files.
+
+## Datasheet First
+
+The manufacturer datasheet is the reference for footprints, including pin numbering, orientation and origin.
+
+Where the JLCPCB/EasyEDA part differs, do not change the footprint to match it. Correct the difference with Fabrication Toolkit fields instead, such as `FT Rotation Offset`, `FT Position Offset` and `FT Origin`.
+
 ## 3D Models
 
 The models are written in [build123d](https://build123d.readthedocs.io/). The STEP files in `ZiTe_Lib.3dshapes` are generated from the scripts in `3d/models` and embedded into their footprints (KiCad >=9). To add or change a model, see [3d/README.md](./3d/README.md).
