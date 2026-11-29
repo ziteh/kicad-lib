@@ -1,9 +1,9 @@
-# FreeCAD
-*.FCStd1
-*.FCStd~
-*.FCBak
-
 # Misc
 .DS_Store
 Thumbs.db
 *.bak
+
+# 3D model scripts
+.venv/
+__pycache__/
+/3d/preview/

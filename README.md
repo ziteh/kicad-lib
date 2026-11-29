@@ -4,7 +4,8 @@ My [KiCad](https://www.kicad.org/) symbol, footprint and 3D model libraries.
 
 - `ZiTe_Lib.kicad_sym`: Symbol library
 - `ZiTe_Lib.pretty`: Footprint library
-- `ZiTe_Lib.3dshapes`: 3D models
+- `ZiTe_Lib.3dshapes`: 3D models (generated STEP files)
+- `3d`: 3D model sources and build script
 
 ## Usage
 
@@ -45,7 +46,9 @@ Follow the style of the [KiCad Library Convention](https://klc.kicad.org/).
 
 ## 3D Models
 
-You can preview the 3D model online by pasting the file URL into [Online 3D Viewer](https://3dviewer.net/index.html) (example: <https://3dviewer.net/index.html#model=https://github.com/ziteh/kicad-lib/blob/main/ZiTe_Lib.3dshapes/PJ-393_8PJ.step>).
+The models are written in [build123d](https://build123d.readthedocs.io/). The STEP files in `ZiTe_Lib.3dshapes` are generated from the scripts in `3d/models` and embedded into their footprints (KiCad >=9). To add or change a model, see [3d/README.md](./3d/README.md).
+
+You can preview the 3D model online by pasting the file URL into [Online 3D Viewer](https://3dviewer.net/index.html) (example: <https://3dviewer.net/index.html#model=https://github.com/ziteh/kicad-lib/blob/main/ZiTe_Lib.3dshapes/Conn_PJ-393_TRRS_8P.step>).
 
 ## Disclaimer & License
 
