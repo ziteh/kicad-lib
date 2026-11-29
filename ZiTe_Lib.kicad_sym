@@ -901,7 +901,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "moco:VSON-CLIP-22_5x6mm (DMM0022A)_Alt1"
+		(property "Footprint" "ZiTe_Lib:VSON-CLIP-22_5x6mm_P0.5mm_DMM0022A"
 			(at 0 -16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1893,7 +1893,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "moco:PowerDI5060-8"
+		(property "Footprint" "ZiTe_Lib:PowerDI5060-8"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3398,7 +3398,7 @@
 				)
 			)
 		)
-		(property "Footprint" "moco:VQFN-40_RGF_5x7mm_0.5mm_pitch_thermalpad"
+		(property "Footprint" "ZiTe_Lib:VQFN-40-1EP_5x7mm_P0.5mm_EP3.7x5.7mm_ThermalVias"
 			(at 0 -45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5031,7 +5031,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ErgoSNM_Keyboard:E73-2G4M08S1C-52840_from_nrfmicro"
+		(property "Footprint" "ZiTe_Lib:Module_E73-2G4M08S1C-52840"
 			(at 33.02 -40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7467,7 +7467,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ErgoSNM_Keyboard:PJ-393 8P TRRS"
+		(property "Footprint" "ZiTe_Lib:Conn_PJ-393_TRRS_8P"
 			(at -17.78 12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7834,7 +7834,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pmw3610_pcb:PMW3610DM-SUDU 16Pin"
+		(property "Footprint" "ZiTe_Lib:Sensor_PMW3610DM-SUDU_DIP-16"
 			(at 0 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8210,7 +8210,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ErgoSNM_Keybaord:Pro_Micro"
+		(property "Footprint" "ZiTe_Lib:Module_Pro_Micro"
 			(at 10.16 16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8882,7 +8882,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ErgoSNM_Keyboard:SK6812MINI-E"
+		(property "Footprint" "ZiTe_Lib:LED_SK6812MINI-E"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9124,7 +9124,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ErgoSNM_Keyboard:SNM_Battery_board"
+		(property "Footprint" "ZiTe_Lib:Module_SNM_Battery_board"
 			(at 2.286 9.398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9414,7 +9414,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ErgoSNM_Keyboard:SNM_Core_board"
+		(property "Footprint" "ZiTe_Lib:Module_SNM_Core_board"
 			(at 34.29 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11076,7 +11076,7 @@
 				)
 			)
 		)
-		(property "Footprint" "moco:VFQFN-48_7x7_EP2.8mm_Pitch0.5mm"
+		(property "Footprint" "ZiTe_Lib:VFQFN-48-1EP_7x7mm_P0.5mm_EP2.8x2.8mm"
 			(at 1.27 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12213,7 +12213,7 @@
 				)
 			)
 		)
-		(property "Footprint" "moco:VFQFPN 9X9X1.0 64 PITCH 0.5"
+		(property "Footprint" "ZiTe_Lib:VFQFPN-64-1EP_9x9mm_P0.5mm_EP4.1x4.1mm"
 			(at 0 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13505,179 +13505,6 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "SW"
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "S"
-			(at 0 -5.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at -1.27 1.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at -1.27 1.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -1.27 1.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "SW_0_1"
-			(polyline
-				(pts
-					(xy -2.54 2.54) (xy -1.524 1.524) (xy -1.524 1.524)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center -1.1684 1.1684)
-				(radius 0.508)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.508 2.54) (xy 2.54 -0.508)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.016 1.016) (xy 2.032 2.032)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 1.143 -1.1938)
-				(radius 0.508)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 -1.524) (xy 2.54 -2.54) (xy 2.54 -2.54) (xy 2.54 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "SW_1_1"
-			(pin passive line
-				(at -2.54 2.54 0)
-				(length 0)
-				(name "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(alternate "2" passive line)
-			)
-			(pin passive line
-				(at 2.54 -2.54 180)
-				(length 0)
-				(name "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(alternate "2" passive line)
-			)
-		)
-		(embedded_fonts no)
-	)
 	(symbol "SW_2P2T"
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14358,6 +14185,179 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "SW_SPST"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "S"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at -1.27 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.27 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -1.27 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SW_SPST_0_1"
+			(polyline
+				(pts
+					(xy -2.54 2.54) (xy -1.524 1.524) (xy -1.524 1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -1.1684 1.1684)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.508 2.54) (xy 2.54 -0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.016 1.016) (xy 2.032 2.032)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.143 -1.1938)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 -1.524) (xy 2.54 -2.54) (xy 2.54 -2.54) (xy 2.54 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "SW_SPST_1_1"
+			(pin passive line
+				(at -2.54 2.54 0)
+				(length 0)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "2" passive line)
+			)
+			(pin passive line
+				(at 2.54 -2.54 180)
+				(length 0)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "2" passive line)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "SiZ250DT"
 		(pin_names
 			(hide yes)
@@ -14387,7 +14387,7 @@
 				)
 			)
 		)
-		(property "Footprint" "moco:PowerPAIR_3x3S"
+		(property "Footprint" "ZiTe_Lib:PowerPAIR_3x3S"
 			(at -5.08 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15035,7 +15035,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "moco:PowerPAIR_6x5F"
+		(property "Footprint" "ZiTe_Lib:PowerPAIR_6x5F"
 			(at 0 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17037,7 +17037,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ErgoSNM_Keybaord:Core51822"
+		(property "Footprint" "ZiTe_Lib:Module_Core51822"
 			(at -33.02 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

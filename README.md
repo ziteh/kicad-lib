@@ -1,28 +1,51 @@
 # KiCad Libraries
 
-My [KiCad](https://www.kicad.org/)/[FreeCAD](https://www.freecad.org/) symbol, footprint and 3D model libraries.
+My [KiCad](https://www.kicad.org/) symbol, footprint and 3D model libraries.
 
-You can include this repo as a [git submodule](https://git-scm.com/docs/git-submodule) via
+- `ZiTe_Lib.kicad_sym`: Symbol library
+- `ZiTe_Lib.pretty`: Footprint library
+- `ZiTe_Lib.3dshapes`: 3D models
+
+## Usage
+
+Add this repo to your project as a [git submodule](https://git-scm.com/docs/git-submodule):
 
 ```sh
 git submodule add https://github.com/ziteh/kicad-lib.git ziteh_kicad_lib
 ```
 
-## List
+Then add both libraries to the project library tables (*Preferences* > *Manage Symbol Libraries* / *Manage Footprint Libraries* > *Project Specific Libraries*, refer to [KiCad Docs](https://docs.kicad.org/master/en/getting_started_in_kicad/getting_started_in_kicad.html#library_and_library_table_basics)). The nickname must be `ZiTe_Lib`.
 
-### 3D Models
+| Table     | Nickname   | Library Path                                        |
+| :-------- | :--------- | :-------------------------------------------------- |
+| Symbol    | `ZiTe_Lib` | `${KIPRJMOD}/../ziteh_kicad_lib/ZiTe_Lib.kicad_sym` |
+| Footprint | `ZiTe_Lib` | `${KIPRJMOD}/../ziteh_kicad_lib/ZiTe_Lib.pretty`    |
 
-You can preview the 3D model online by pasting the file URL into [Online 3D Viewer](https://3dviewer.net/index.html) ([example](https://3dviewer.net/index.html#model=https://github.com/ziteh/kicad-lib/blob/main/ZiTe_Lib.3dshapes/PJ-393_8PJ.step)).
+The paths above assume the KiCad project is one folder below the repo root. Adjust the number of `../` to your layout, and avoid absolute paths.
 
-| Name                                | Desc                                |
-| :---------------------------------- | :---------------------------------- |
-| PJ-393_8PJ                          | 3.5mm TRRS jack 8pin SMD            |
-| SK19_G2                             | Switch 1P2T 3pin SMD, 9.1x3.5x3.2mm |
-| USB_Type-C_12pin_HRO_TYPE-C-31-M-12 | USB Type-C Receptacle USB2.0 12pin  |
+### Update
 
-## TODO
+A submodule stays at a fixed commit until you update it:
 
-- [ ]: Pending merging of `ErgoSNM_Keyboard_Library` into `ZiTe_Lib`
+```sh
+git submodule update --remote ziteh_kicad_lib
+git add ziteh_kicad_lib
+git commit -m "chore: update ziteh kicad lib"
+```
+
+## Naming
+
+Follow the style of the [KiCad Library Convention](https://klc.kicad.org/).
+
+**General:**
+
+- Use only letters, digits, `_`, `-` and `.`. No spaces or parentheses.
+- Separate fields with `_`. Keep the `-` inside part numbers.
+- Write dimensions as `5x7mm` and pitch as `P0.5mm`.
+
+## 3D Models
+
+You can preview the 3D model online by pasting the file URL into [Online 3D Viewer](https://3dviewer.net/index.html) (example: <https://3dviewer.net/index.html#model=https://github.com/ziteh/kicad-lib/blob/main/ZiTe_Lib.3dshapes/PJ-393_8PJ.step>).
 
 ## Disclaimer & License
 
