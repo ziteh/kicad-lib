@@ -49,7 +49,18 @@
 			)
 		)
 	)
-	(property "MFR. Part #" "AFC01-S08FCA-00"
+	(property "Manufacturer" "JUSHUO"
+		(at 0 -1.685 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "849b29d9-1456-4de2-9226-530c941c6ed4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" "AFC01-S08FCA-00"
 		(at 0 -1.685 0)
 		(layer "F.Fab")
 		(hide yes)

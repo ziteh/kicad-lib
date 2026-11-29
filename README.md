@@ -65,9 +65,12 @@ Record part numbers in these fields, using the names exactly as written:
 | Field           | Value                     | Example           |
 | :-------------- | :------------------------ | :---------------- |
 | `JLCPCB Part #` | JLCPCB / LCSC part number | `C262657`         |
-| `MFR. Part #`   | Manufacturer part number  | `AFC01-S08FCA-00` |
+| `MPN`           | Manufacturer part number  | `AFC01-S08FCA-00` |
+| `Manufacturer`  | Manufacturer name         | `JUSHUO`          |
 
-`JLCPCB Part #` work with [Fabrication Toolkit](https://github.com/bennymeg/Fabrication-Toolkit), a KiCad plugin that generates JLCPCB production files.
+Add `Manufacturer` only when it is useful, such as when the `MPN` is shared by several makers or does not make the maker obvious.
+
+`JLCPCB Part #` works with [Fabrication Toolkit](https://github.com/bennymeg/Fabrication-Toolkit), a KiCad plugin that generates JLCPCB production files.
 
 ## Datasheet First
 

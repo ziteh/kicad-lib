@@ -7878,7 +7878,7 @@
 				)
 			)
 		)
-		(property "MFR. Part #" "PMW3610DM-SUDU"
+		(property "MPN" "PMW3610DM-SUDU"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17092,7 +17092,7 @@
 				)
 			)
 		)
-		(property "MFR. Part #" "TPS7A0218PDBVR"
+		(property "MPN" "TPS7A0218PDBVR"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
