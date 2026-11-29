@@ -3,7 +3,9 @@
 Dimensions are mostly measured by hand.
 """
 
-from build123d import Color, Cylinder, Face, Pos, Wire, extrude
+from collections.abc import Sequence
+
+from build123d import Color, Cylinder, Face, Part, Pos, Wire, extrude
 
 from cad import Mount, block
 
@@ -25,7 +27,7 @@ POST_D = 1.0
 POST_TOP_Z = REFERENCE_Z + 7.85
 
 
-def prism(points, half_width):
+def prism(points: Sequence[tuple[float, float]], half_width: float) -> Part:
     """Polygon in the XZ plane, extruded to both sides of Y=0."""
     face = Face(Wire.make_polygon([(x, 0, z) for x, z in points], close=True))
     return extrude(face, amount=half_width, dir=(0, 1, 0), both=True)

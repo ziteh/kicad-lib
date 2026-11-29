@@ -35,38 +35,22 @@ uv run build.py --help
 
 ## Model Script
 
-```python
-"""Part description and datasheet URL."""
+`uv run build.py new NAME` creates a script from a template. For complete examples, see [the SPDT switch](models/SW_SPDT_9x3.5x3.5mm.py) (one colour) and [the PMW3610 sensor](models/Sensor_PMW3610DM-SUDU_DIP-16.py) (several colours).
 
-from cad import DARK_GRAY, Mount, block, peg
-
-COLOR = DARK_GRAY
-MOUNTS = [Mount("SW_Example", offset=(0, 0, 0), rotate=(0, 0, 90))]
-
-
-def build(body_w=9.0, body_d=3.5, body_h=3.5):
-    part = block((-body_w / 2, body_w / 2), (-body_d / 2, body_d / 2), (0, body_h))
-    part += [peg(x, 0, d=0.7, length=0.5) for x in (-3.4, 3.4)]
-    return part
-```
-
+- `build()` returns one solid, which gets `COLOR`. For several colours, return a `Compound` and set a colour on each child. `COLOR` is then unused.
+- `MOUNTS` can list several footprints, such as a `_HandSoldering` variant, or be empty.
 - Units are millimetres. Z points up and the PCB top surface is at Z=0.
 - Model +Y points toward the top of the footprint editor (footprint -Y) when `rotate` is zero. A positive Z rotation turns clockwise seen from above.
-- `block()` takes a (min, max) range per axis. `peg()` is a locating pin below the board. Any build123d operation can be used.
-- `MOUNTS` can list several footprints, such as a `_HandSoldering` variant, or be empty.
-- For several colours, return a `Compound` and set a colour on each part. `COLOR` is then unused:
+- `cad.py` has helpers such as `block()` and `peg()`. Any build123d operation can be used.
 
-```python
-from build123d import Color, Compound
+## Dimensions
 
-
-def build():
-    body = block((-2, 2), (-1, 1), (0, 1))
-    body.color = Color(0.1, 0.1, 0.1)
-    lead = block((2, 3), (-0.2, 0.2), (0, 0.2))
-    lead.color = Color(0.8, 0.8, 0.8)
-    return Compound(children=[body, lead])
-```
+| Dimension | Where to put it |
+|---|---|
+| Used more than once, or related to other dimensions | Module constant |
+| Meaning not obvious, such as a height reference or a spacing | Module constant with a comment |
+| Used once and clear from the context | Inline, such as in the `block()` call |
+| Calculated from other dimensions and used only in `build()` | Local variable |
 
 ## Notes
 

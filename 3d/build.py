@@ -33,7 +33,8 @@ COMMANDS: dict[str, tuple[str | None, str]] = {
 HELP_EPILOG = """\
 add a model:
   1. new NAME       naming the model after its footprint fills in MOUNTS
-  2. edit models/NAME.py: datasheet URL in the docstring, COLOR, MOUNTS, build()
+  2. edit models/NAME.py: datasheet URL in the docstring, COLOR, MOUNTS,
+     dimensions, build()
   3. build NAME
   4. preview NAME   to move or turn the model, change offset and rotate in MOUNTS,
                     then build again
@@ -47,10 +48,14 @@ from cad import DARK_GRAY, Mount, block, peg
 COLOR = DARK_GRAY
 MOUNTS = [{mounts}]
 
+BODY_W = 5.0
+BODY_D = 5.0
+BODY_H = 2.0
 
-def build(body_w=5.0, body_d=5.0, body_h=2.0):
+
+def build():
     # Millimetres, Z up, PCB top surface at Z=0.
-    part = block((-body_w / 2, body_w / 2), (-body_d / 2, body_d / 2), (0, body_h))
+    part = block((-BODY_W / 2, BODY_W / 2), (-BODY_D / 2, BODY_D / 2), (0, BODY_H))
     return part
 '''
 

@@ -3,7 +3,11 @@
 PMS0003-PMW3610DM-SUDU-DS-R2.4-170914.pdf: page 3 & 4.
 """
 
-from build123d import Color, Compound, Cylinder, Face, Pos, Wire, extrude
+from collections.abc import Sequence
+from typing import Literal
+
+from build123d import Color, Compound, Cylinder, Face, Part, Pos, Wire, extrude
+from build123d.topology import Shape
 
 from cad import DARK_GRAY, Mount, block
 
@@ -20,14 +24,14 @@ GUIDE_HOLES = ((6.67, 3.37), (-3.65, -3.18))  # take the lens guide posts
 GUIDE_HOLE_D = 1.0
 
 
-def prism(points, half_width):
+def prism(points: Sequence[tuple[float, float]], half_width: float) -> Part:
     """Polygon in the XZ plane, extruded to both sides of Y=0."""
     face = Face(Wire.make_polygon([(x, 0, z) for x, z in points], close=True))
     return extrude(face, amount=half_width, dir=(0, 1, 0), both=True)
 
 
-def lead(x, side):
-    def span(a, b):
+def lead(x: float, side: Literal[-1, 1]) -> Shape:
+    def span(a: float, b: float) -> tuple[float, float]:
         return (side * a, side * b)
 
     outer = ROW_Y + 0.1
